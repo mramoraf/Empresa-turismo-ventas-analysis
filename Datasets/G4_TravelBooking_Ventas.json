@@ -1,0 +1,1447 @@
+{
+  "empresa": "TravelBooking Turismo",
+  "periodo": "2026",
+  "fuente": "Exportación de operaciones",
+  "operaciones": [
+    {
+      "idOperacion": "TB0001",
+      "fecha": "2026-07-17",
+      "cliente": "T040",
+      "producto": "SV003",
+      "unidades": 11,
+      "canal": "Comercial",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0002",
+      "fecha": "2026-04-18",
+      "cliente": "T047",
+      "producto": "SV018",
+      "unidades": 9,
+      "canal": "Comercial",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0003",
+      "fecha": "2026-05-04",
+      "cliente": "T058",
+      "producto": "SV009",
+      "unidades": 3,
+      "canal": "Web",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0004",
+      "fecha": "2026-03-31",
+      "cliente": "T022",
+      "producto": "SV003",
+      "unidades": 9,
+      "canal": "Web",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0005",
+      "fecha": "2026-07-29",
+      "cliente": "T039",
+      "producto": "SV019",
+      "unidades": 2,
+      "canal": "Web",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0006",
+      "fecha": "2026-07-13",
+      "cliente": "T052",
+      "producto": "SV013",
+      "unidades": 2,
+      "canal": "Comercial",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0007",
+      "fecha": "2026-06-12",
+      "cliente": "T015",
+      "producto": "SV005",
+      "unidades": 5,
+      "canal": "Comercial",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0008",
+      "fecha": "2026-04-03",
+      "cliente": "T020",
+      "producto": "SV012",
+      "unidades": 12,
+      "canal": "Agencia",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0009",
+      "fecha": "2026-06-28",
+      "cliente": "T025",
+      "producto": "SV012",
+      "unidades": 6,
+      "canal": "Web",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0010",
+      "fecha": "2026-01-11",
+      "cliente": "T053",
+      "producto": "SV001",
+      "unidades": 11,
+      "canal": "Partner",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0011",
+      "fecha": "2026-04-14",
+      "cliente": "T023",
+      "producto": "SV004",
+      "unidades": 6,
+      "canal": "Partner",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0012",
+      "fecha": "2026-01-02",
+      "cliente": "T049",
+      "producto": "SV019",
+      "unidades": 1,
+      "canal": "Partner",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0013",
+      "fecha": "2026-05-04",
+      "cliente": "T060",
+      "producto": "SV014",
+      "unidades": 6,
+      "canal": "Partner",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0014",
+      "fecha": "2026-06-17",
+      "cliente": "T038",
+      "producto": "SV024",
+      "unidades": 11,
+      "canal": "Web",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0015",
+      "fecha": "2026-07-11",
+      "cliente": "T012",
+      "producto": "SV026",
+      "unidades": 11,
+      "canal": "Web",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0016",
+      "fecha": "2026-01-03",
+      "cliente": "T004",
+      "producto": "SV015",
+      "unidades": 11,
+      "canal": "Agencia",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0017",
+      "fecha": "2026-04-11",
+      "cliente": "T012",
+      "producto": "SV017",
+      "unidades": 1,
+      "canal": "Web",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0018",
+      "fecha": "2026-03-10",
+      "cliente": "T056",
+      "producto": "SV018",
+      "unidades": 2,
+      "canal": "Agencia",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0019",
+      "fecha": "2026-06-21",
+      "cliente": "T002",
+      "producto": "SV003",
+      "unidades": 11,
+      "canal": "Web",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0020",
+      "fecha": "2026-05-23",
+      "cliente": "T052",
+      "producto": "SV008",
+      "unidades": 8,
+      "canal": "Comercial",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0021",
+      "fecha": "2026-05-15",
+      "cliente": "T999",
+      "producto": "SV002",
+      "unidades": 1,
+      "canal": "Agencia",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0022",
+      "fecha": "2026-07-01",
+      "cliente": "T031",
+      "producto": "SV017",
+      "unidades": 1,
+      "canal": "Partner",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0023",
+      "fecha": "2026-02-24",
+      "cliente": "T051",
+      "producto": "SV009",
+      "unidades": 7,
+      "canal": "Comercial",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0024",
+      "fecha": "2026-03-06",
+      "cliente": "T045",
+      "producto": "SV019",
+      "unidades": 10,
+      "canal": "Agencia",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0025",
+      "fecha": "2026-07-23",
+      "cliente": "T023",
+      "producto": "SV009",
+      "unidades": 4,
+      "canal": "Comercial",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0026",
+      "fecha": "2026-03-18",
+      "cliente": "T017",
+      "producto": "SV029",
+      "unidades": 2,
+      "canal": "Agencia",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0027",
+      "fecha": "2026-04-13",
+      "cliente": "T060",
+      "producto": "SV026",
+      "unidades": 8,
+      "canal": "Agencia",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0028",
+      "fecha": "2026-06-20",
+      "cliente": "T011",
+      "producto": "SV030",
+      "unidades": 10,
+      "canal": "Comercial",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0029",
+      "fecha": "2026-05-02",
+      "cliente": "T041",
+      "producto": "SV024",
+      "unidades": 11,
+      "canal": "Comercial",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0030",
+      "fecha": "2026-03-17",
+      "cliente": "T059",
+      "producto": "SV021",
+      "unidades": 9,
+      "canal": "Agencia",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0031",
+      "fecha": "2026-01-03",
+      "cliente": "T060",
+      "producto": "SV008",
+      "unidades": 10,
+      "canal": "Web",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0032",
+      "fecha": "2026-02-21",
+      "cliente": "T045",
+      "producto": "SV031",
+      "unidades": 3,
+      "canal": "Comercial",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0033",
+      "fecha": "2026-01-13",
+      "cliente": "T024",
+      "producto": "SV007",
+      "unidades": 3,
+      "canal": "Agencia",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0034",
+      "fecha": "2026-03-07",
+      "cliente": "T012",
+      "producto": "SV021",
+      "unidades": 1,
+      "canal": "Agencia",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0035",
+      "fecha": "2026-02-16",
+      "cliente": "T052",
+      "producto": "SV024",
+      "unidades": 6,
+      "canal": "Web",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0036",
+      "fecha": "2026-07-05",
+      "cliente": "T050",
+      "producto": "SV016",
+      "unidades": 8,
+      "canal": "Partner",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0037",
+      "fecha": "2026-03-09",
+      "cliente": "T011",
+      "producto": "SV023",
+      "unidades": 12,
+      "canal": "Web",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0038",
+      "fecha": "2026-01-26",
+      "cliente": "T022",
+      "producto": "SV010",
+      "unidades": 1,
+      "canal": "Comercial",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0039",
+      "fecha": "2026-05-08",
+      "cliente": "T051",
+      "producto": "SV011",
+      "unidades": 9,
+      "canal": "Comercial",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0040",
+      "fecha": "2026-05-02",
+      "cliente": "T037",
+      "producto": "SV012",
+      "unidades": 4,
+      "canal": "Comercial",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0041",
+      "fecha": "2026-03-12",
+      "cliente": "T016",
+      "producto": "SV007",
+      "unidades": 2,
+      "canal": "Agencia",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0042",
+      "fecha": "2026-03-09",
+      "cliente": "T055",
+      "producto": "SV032",
+      "unidades": 2,
+      "canal": "Comercial",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0043",
+      "fecha": "2026-07-01",
+      "cliente": "T053",
+      "producto": "SV020",
+      "unidades": 2,
+      "canal": "Partner",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0044",
+      "fecha": "2026-03-28",
+      "cliente": "T017",
+      "producto": "SV014",
+      "unidades": 1,
+      "canal": "Web",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0045",
+      "fecha": "2026-07-10",
+      "cliente": "T036",
+      "producto": "SV024",
+      "unidades": 10,
+      "canal": "Agencia",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0046",
+      "fecha": "2026-03-09",
+      "cliente": "T021",
+      "producto": "SV031",
+      "unidades": 1,
+      "canal": "Web",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0047",
+      "fecha": "2026-06-30",
+      "cliente": "T034",
+      "producto": "SV008",
+      "unidades": 5,
+      "canal": "Web",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0048",
+      "fecha": "2026-04-24",
+      "cliente": "T055",
+      "producto": "SV031",
+      "unidades": 11,
+      "canal": "Comercial",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0049",
+      "fecha": "2026-02-24",
+      "cliente": "T002",
+      "producto": "SV999",
+      "unidades": 7,
+      "canal": "Web",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0050",
+      "fecha": "2026-07-23",
+      "cliente": "T014",
+      "producto": "SV025",
+      "unidades": 4,
+      "canal": "Comercial",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0051",
+      "fecha": "2026-06-14",
+      "cliente": "T028",
+      "producto": "SV002",
+      "unidades": 2,
+      "canal": "Comercial",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0052",
+      "fecha": "2026-01-22",
+      "cliente": "T025",
+      "producto": "SV029",
+      "unidades": 3,
+      "canal": "Agencia",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0053",
+      "fecha": "2026-05-24",
+      "cliente": "T018",
+      "producto": "SV013",
+      "unidades": 10,
+      "canal": "Web",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0054",
+      "fecha": "2026-07-21",
+      "cliente": "T007",
+      "producto": "SV011",
+      "unidades": 3,
+      "canal": "Agencia",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0055",
+      "fecha": "2026-04-04",
+      "cliente": "T028",
+      "producto": "SV025",
+      "unidades": 10,
+      "canal": "Comercial",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0056",
+      "fecha": "2026-01-14",
+      "cliente": "T040",
+      "producto": "SV013",
+      "unidades": 4,
+      "canal": "Web",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0057",
+      "fecha": "2026-05-16",
+      "cliente": "T031",
+      "producto": "SV002",
+      "unidades": 7,
+      "canal": "Web",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0058",
+      "fecha": "2026-07-30",
+      "cliente": "T024",
+      "producto": "SV010",
+      "unidades": 5,
+      "canal": "Partner",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0059",
+      "fecha": "2026-03-14",
+      "cliente": "T040",
+      "producto": "SV012",
+      "unidades": 12,
+      "canal": "Agencia",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0060",
+      "fecha": "2026-04-23",
+      "cliente": "T009",
+      "producto": "SV016",
+      "unidades": 12,
+      "canal": "Agencia",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0061",
+      "fecha": "2026-01-07",
+      "cliente": "T040",
+      "producto": "SV016",
+      "unidades": 4,
+      "canal": "Agencia",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0062",
+      "fecha": "2026-07-17",
+      "cliente": "T043",
+      "producto": "SV006",
+      "unidades": 11,
+      "canal": "Partner",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0063",
+      "fecha": "2026-05-03",
+      "cliente": "T051",
+      "producto": "SV002",
+      "unidades": 2,
+      "canal": "Agencia",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0064",
+      "fecha": "2026-02-24",
+      "cliente": "T003",
+      "producto": "SV009",
+      "unidades": 1,
+      "canal": "Agencia",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0065",
+      "fecha": "2026-02-06",
+      "cliente": "T027",
+      "producto": "SV027",
+      "unidades": 4,
+      "canal": "Partner",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0066",
+      "fecha": "2026-02-01",
+      "cliente": "T008",
+      "producto": "SV004",
+      "unidades": 11,
+      "canal": "Agencia",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0067",
+      "fecha": "2026-07-14",
+      "cliente": "T057",
+      "producto": "SV013",
+      "unidades": 7,
+      "canal": "Agencia",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0068",
+      "fecha": "2026-01-06",
+      "cliente": "T034",
+      "producto": "SV032",
+      "unidades": 3,
+      "canal": "Comercial",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0069",
+      "fecha": "2026-07-06",
+      "cliente": "T037",
+      "producto": "SV014",
+      "unidades": 6,
+      "canal": "Comercial",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0070",
+      "fecha": "2026-03-29",
+      "cliente": "T999",
+      "producto": "SV007",
+      "unidades": 7,
+      "canal": "Partner",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0071",
+      "fecha": "2026-07-17",
+      "cliente": "T042",
+      "producto": "SV011",
+      "unidades": 8,
+      "canal": "Web",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0072",
+      "fecha": "2026-01-06",
+      "cliente": "T051",
+      "producto": "SV006",
+      "unidades": 8,
+      "canal": "Web",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0073",
+      "fecha": "2026-07-28",
+      "cliente": "T022",
+      "producto": "SV026",
+      "unidades": 7,
+      "canal": "Comercial",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0074",
+      "fecha": "2026-02-08",
+      "cliente": "T020",
+      "producto": "SV009",
+      "unidades": 12,
+      "canal": "Agencia",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0075",
+      "fecha": "2026-04-11",
+      "cliente": "T051",
+      "producto": "SV006",
+      "unidades": 3,
+      "canal": "Comercial",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0076",
+      "fecha": "2026-05-10",
+      "cliente": "T018",
+      "producto": "SV017",
+      "unidades": 2,
+      "canal": "Comercial",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0077",
+      "fecha": "2026-05-29",
+      "cliente": "T040",
+      "producto": "SV024",
+      "unidades": 7,
+      "canal": "Agencia",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0078",
+      "fecha": "2026-01-16",
+      "cliente": "T026",
+      "producto": "SV007",
+      "unidades": 3,
+      "canal": "Web",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0079",
+      "fecha": "2026-03-28",
+      "cliente": "T032",
+      "producto": "SV002",
+      "unidades": 2,
+      "canal": "Partner",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0080",
+      "fecha": "2026-05-19",
+      "cliente": "T004",
+      "producto": "SV016",
+      "unidades": 10,
+      "canal": "Agencia",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0081",
+      "fecha": "2026-03-10",
+      "cliente": "T014",
+      "producto": "SV017",
+      "unidades": 11,
+      "canal": "Comercial",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0082",
+      "fecha": "2026-04-20",
+      "cliente": "T049",
+      "producto": "SV031",
+      "unidades": 9,
+      "canal": "Comercial",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0083",
+      "fecha": "2026-02-12",
+      "cliente": "T032",
+      "producto": "SV008",
+      "unidades": -3,
+      "canal": "Comercial",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0084",
+      "fecha": "2026-06-21",
+      "cliente": "T058",
+      "producto": "SV007",
+      "unidades": 12,
+      "canal": "Comercial",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0085",
+      "fecha": "2026-03-28",
+      "cliente": "T025",
+      "producto": "SV031",
+      "unidades": 9,
+      "canal": "Comercial",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0086",
+      "fecha": "2026-03-26",
+      "cliente": "T054",
+      "producto": "SV030",
+      "unidades": 9,
+      "canal": "Partner",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0087",
+      "fecha": "2026-02-09",
+      "cliente": "T060",
+      "producto": "SV001",
+      "unidades": 12,
+      "canal": "Agencia",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0088",
+      "fecha": "2026-03-02",
+      "cliente": "T040",
+      "producto": "SV014",
+      "unidades": 2,
+      "canal": "Partner",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0089",
+      "fecha": "2026-03-16",
+      "cliente": "T008",
+      "producto": "SV001",
+      "unidades": 3,
+      "canal": "Agencia",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0090",
+      "fecha": "2026-03-10",
+      "cliente": "T021",
+      "producto": "SV026",
+      "unidades": 7,
+      "canal": "Comercial",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0091",
+      "fecha": "2026-01-03",
+      "cliente": "T031",
+      "producto": "SV018",
+      "unidades": 7,
+      "canal": "Partner",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0092",
+      "fecha": "2026-02-22",
+      "cliente": "T004",
+      "producto": "SV004",
+      "unidades": 2,
+      "canal": "Comercial",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0093",
+      "fecha": "2026-05-04",
+      "cliente": "T045",
+      "producto": "SV016",
+      "unidades": 11,
+      "canal": "Comercial",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0094",
+      "fecha": "2026-05-20",
+      "cliente": "T016",
+      "producto": "SV029",
+      "unidades": 1,
+      "canal": "Comercial",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0095",
+      "fecha": "2026-01-08",
+      "cliente": "T041",
+      "producto": "SV024",
+      "unidades": 11,
+      "canal": "Partner",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0096",
+      "fecha": "2026-06-24",
+      "cliente": "T035",
+      "producto": "SV024",
+      "unidades": 5,
+      "canal": "Partner",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0097",
+      "fecha": "2026-06-07",
+      "cliente": "T019",
+      "producto": "SV022",
+      "unidades": 9,
+      "canal": "Comercial",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0098",
+      "fecha": "2026-04-25",
+      "cliente": "T013",
+      "producto": "SV016",
+      "unidades": 10,
+      "canal": "Partner",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0099",
+      "fecha": "2027-12-31",
+      "cliente": "T006",
+      "producto": "SV020",
+      "unidades": 7,
+      "canal": "Agencia",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0100",
+      "fecha": "2026-01-02",
+      "cliente": "T005",
+      "producto": "SV022",
+      "unidades": 8,
+      "canal": "Agencia",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0101",
+      "fecha": "2026-05-14",
+      "cliente": "T058",
+      "producto": "SV022",
+      "unidades": 6,
+      "canal": "Web",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0102",
+      "fecha": "2026-05-08",
+      "cliente": "T057",
+      "producto": "SV025",
+      "unidades": 12,
+      "canal": "Partner",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0103",
+      "fecha": "2026-01-19",
+      "cliente": "T031",
+      "producto": "SV003",
+      "unidades": 7,
+      "canal": "Comercial",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0104",
+      "fecha": "2026-06-28",
+      "cliente": "T005",
+      "producto": "SV016",
+      "unidades": 8,
+      "canal": "Web",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0105",
+      "fecha": "2026-01-09",
+      "cliente": "T032",
+      "producto": "SV032",
+      "unidades": 1,
+      "canal": "Partner",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0106",
+      "fecha": "2026-05-29",
+      "cliente": "T022",
+      "producto": "SV002",
+      "unidades": 8,
+      "canal": "Agencia",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0107",
+      "fecha": "2026-02-09",
+      "cliente": "T027",
+      "producto": "SV006",
+      "unidades": 2,
+      "canal": "Agencia",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0108",
+      "fecha": "2026-03-12",
+      "cliente": "T043",
+      "producto": "SV022",
+      "unidades": 1,
+      "canal": "Agencia",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0109",
+      "fecha": "2026-01-17",
+      "cliente": "T022",
+      "producto": "SV003",
+      "unidades": 9,
+      "canal": "Agencia",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0110",
+      "fecha": "2026-06-05",
+      "cliente": "T051",
+      "producto": "SV003",
+      "unidades": 3,
+      "canal": "Partner",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0111",
+      "fecha": "2026-05-05",
+      "cliente": "T020",
+      "producto": "SV031",
+      "unidades": 5,
+      "canal": "Partner",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0112",
+      "fecha": "2026-03-10",
+      "cliente": "T039",
+      "producto": "SV001",
+      "unidades": 4,
+      "canal": "Comercial",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0113",
+      "fecha": "2026-06-07",
+      "cliente": "T008",
+      "producto": "SV015",
+      "unidades": 4,
+      "canal": "Agencia",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0114",
+      "fecha": "2026-01-13",
+      "cliente": "T008",
+      "producto": "SV015",
+      "unidades": 8,
+      "canal": "Partner",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0115",
+      "fecha": "2026-07-08",
+      "cliente": "T034",
+      "producto": "SV028",
+      "unidades": 5,
+      "canal": "Web",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0116",
+      "fecha": "2026-06-08",
+      "cliente": "T042",
+      "producto": "SV005",
+      "unidades": 9,
+      "canal": "Web",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0117",
+      "fecha": "2026-07-26",
+      "cliente": "T026",
+      "producto": "SV999",
+      "unidades": 2,
+      "canal": "Comercial",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0118",
+      "fecha": "2026-05-12",
+      "cliente": "T060",
+      "producto": "SV023",
+      "unidades": 3,
+      "canal": "Agencia",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0119",
+      "fecha": "2026-05-20",
+      "cliente": "T039",
+      "producto": "SV011",
+      "unidades": 12,
+      "canal": "Comercial",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0120",
+      "fecha": "2026-04-23",
+      "cliente": "T041",
+      "producto": "SV015",
+      "unidades": 11,
+      "canal": "Partner",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0121",
+      "fecha": "2026-05-12",
+      "cliente": "T016",
+      "producto": "SV020",
+      "unidades": 3,
+      "canal": "Partner",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0122",
+      "fecha": "2026-07-05",
+      "cliente": "T037",
+      "producto": "SV006",
+      "unidades": 8,
+      "canal": "Agencia",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0123",
+      "fecha": "2026-07-08",
+      "cliente": "T027",
+      "producto": "SV008",
+      "unidades": 1,
+      "canal": "Comercial",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0124",
+      "fecha": "2026-02-09",
+      "cliente": "T014",
+      "producto": "SV021",
+      "unidades": 1,
+      "canal": "Agencia",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0125",
+      "fecha": "2026-06-17",
+      "cliente": "T056",
+      "producto": "SV005",
+      "unidades": 7,
+      "canal": "Agencia",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0126",
+      "fecha": "2026-07-24",
+      "cliente": "T007",
+      "producto": "SV007",
+      "unidades": 11,
+      "canal": "Partner",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0127",
+      "fecha": "2026-06-19",
+      "cliente": "T027",
+      "producto": "SV008",
+      "unidades": 11,
+      "canal": "Agencia",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0128",
+      "fecha": "2026-04-08",
+      "cliente": "T049",
+      "producto": "SV021",
+      "unidades": 11,
+      "canal": "Agencia",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0129",
+      "fecha": "2026-06-07",
+      "cliente": "T046",
+      "producto": "SV024",
+      "unidades": 5,
+      "canal": "Comercial",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0130",
+      "fecha": "2026-04-29",
+      "cliente": "T999",
+      "producto": "SV025",
+      "unidades": 2,
+      "canal": "Web",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0131",
+      "fecha": "2026-07-03",
+      "cliente": "T054",
+      "producto": "SV021",
+      "unidades": 11,
+      "canal": "Agencia",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0132",
+      "fecha": "2026-06-18",
+      "cliente": "T003",
+      "producto": "SV015",
+      "unidades": 3,
+      "canal": "Comercial",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0133",
+      "fecha": "2026-06-18",
+      "cliente": "T008",
+      "producto": "SV009",
+      "unidades": 5,
+      "canal": "Web",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0134",
+      "fecha": "2026-06-15",
+      "cliente": "T034",
+      "producto": "SV009",
+      "unidades": 3,
+      "canal": "Agencia",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0135",
+      "fecha": "2026-01-08",
+      "cliente": "T046",
+      "producto": "SV026",
+      "unidades": 11,
+      "canal": "Web",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0136",
+      "fecha": "2026-04-11",
+      "cliente": "T056",
+      "producto": "SV019",
+      "unidades": 12,
+      "canal": "Agencia",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0137",
+      "fecha": "2026-01-25",
+      "cliente": "T005",
+      "producto": "SV032",
+      "unidades": 6,
+      "canal": "Agencia",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0138",
+      "fecha": "2026-02-24",
+      "cliente": "T053",
+      "producto": "SV004",
+      "unidades": 7,
+      "canal": "Partner",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0139",
+      "fecha": "2026-07-09",
+      "cliente": "T024",
+      "producto": "SV016",
+      "unidades": 2,
+      "canal": "Web",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0140",
+      "fecha": "2026-07-26",
+      "cliente": "T035",
+      "producto": "SV016",
+      "unidades": 5,
+      "canal": "Agencia",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0141",
+      "fecha": "2026-04-01",
+      "cliente": "T009",
+      "producto": "SV001",
+      "unidades": 10,
+      "canal": "Agencia",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0142",
+      "fecha": "2026-04-27",
+      "cliente": "T029",
+      "producto": "SV008",
+      "unidades": 2,
+      "canal": "Comercial",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0143",
+      "fecha": "2026-01-03",
+      "cliente": "T051",
+      "producto": "SV020",
+      "unidades": 11,
+      "canal": "Web",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0144",
+      "fecha": "2026-05-20",
+      "cliente": "T043",
+      "producto": "SV017",
+      "unidades": 4,
+      "canal": "Web",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0145",
+      "fecha": "2026-03-29",
+      "cliente": "T019",
+      "producto": "SV015",
+      "unidades": 11,
+      "canal": "Partner",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0146",
+      "fecha": "2026-05-14",
+      "cliente": "T058",
+      "producto": "SV014",
+      "unidades": 11,
+      "canal": "Comercial",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0147",
+      "fecha": "2026-02-06",
+      "cliente": "T008",
+      "producto": "SV018",
+      "unidades": 8,
+      "canal": "Agencia",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0148",
+      "fecha": "2026-04-29",
+      "cliente": "T053",
+      "producto": "SV014",
+      "unidades": 4,
+      "canal": "Partner",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0149",
+      "fecha": "2026-06-11",
+      "cliente": "T060",
+      "producto": "SV018",
+      "unidades": 10,
+      "canal": "Web",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0150",
+      "fecha": "2026-03-05",
+      "cliente": "T011",
+      "producto": "SV003",
+      "unidades": 12,
+      "canal": "Agencia",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0151",
+      "fecha": "2026-05-09",
+      "cliente": "T043",
+      "producto": "SV020",
+      "unidades": 3,
+      "canal": "Partner",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0152",
+      "fecha": "2026-04-05",
+      "cliente": "T035",
+      "producto": "SV028",
+      "unidades": 1,
+      "canal": "Web",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0153",
+      "fecha": "2026-04-07",
+      "cliente": "T055",
+      "producto": "SV030",
+      "unidades": 4,
+      "canal": "Comercial",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0154",
+      "fecha": "2026-05-30",
+      "cliente": "T018",
+      "producto": "SV012",
+      "unidades": 5,
+      "canal": "Web",
+      "responsable": "Pablo"
+    },
+    {
+      "idOperacion": "TB0155",
+      "fecha": "2026-02-23",
+      "cliente": "T008",
+      "producto": "SV007",
+      "unidades": 10,
+      "canal": "Web",
+      "responsable": "Laura"
+    },
+    {
+      "idOperacion": "TB0156",
+      "fecha": "2026-05-24",
+      "cliente": "T058",
+      "producto": "SV010",
+      "unidades": 12,
+      "canal": "Agencia",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0157",
+      "fecha": "2026-01-07",
+      "cliente": "T012",
+      "producto": "SV005",
+      "unidades": 6,
+      "canal": "Agencia",
+      "responsable": "Nuria"
+    },
+    {
+      "idOperacion": "TB0158",
+      "fecha": "2026-07-28",
+      "cliente": "T018",
+      "producto": "SV029",
+      "unidades": 4,
+      "canal": "Partner",
+      "responsable": "Javier"
+    },
+    {
+      "idOperacion": "TB0159",
+      "fecha": "2026-06-22",
+      "cliente": "T047",
+      "producto": "SV012",
+      "unidades": 1,
+      "canal": "Partner",
+      "responsable": "Irene"
+    },
+    {
+      "idOperacion": "TB0160",
+      "fecha": "2026-05-17",
+      "cliente": "T050",
+      "producto": "SV004",
+      "unidades": 5,
+      "canal": "Agencia",
+      "responsable": "Nuria"
+    }
+  ]
+}

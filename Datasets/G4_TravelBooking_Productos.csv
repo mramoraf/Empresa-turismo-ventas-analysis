@@ -1,0 +1,34 @@
+﻿CodProducto;Producto;Categoria;Precio;Proveedor;Observacion
+SV001;Hotel 3 Noches;Seguros;339.86;TravelNet;Revisar
+SV002;Vuelo Nacional;Experiencias;1784.21;ExperienceNow;
+SV003;Pack Escapada;Transporte;1268.95;ExperienceNow;
+SV004;Seguro Viaje;EXPERIENCIAS;1641.25;ExperienceNow;Revisar
+SV005;Traslado Aeropuerto;Paquetes;1091.21;ExperienceNow;Descatalogado
+SV006;Excursión Guiada;Experiencias;1527.27;ExperienceNow;
+SV007;Crucero Mediterráneo;Paquetes;;FlyPlus;
+SV008;Circuito Europa;transporte;963.49;ExperienceNow;Descatalogado
+SV009;Alquiler Coche;Transporte;1197.59;FlyPlus;Revisar
+SV010;Tour Gastronómico;Seguros;1626.53;TravelNet;Revisar
+SV011;Hotel 3 Noches 11;Alojamiento;-23.02;FlyPlus;Revisar
+SV012;Vuelo Nacional 12;transporte;1306.58;HotelHub;
+SV013;Pack Escapada 13;Transporte;325.61;TravelNet;
+SV014;Seguro Viaje 14;Transporte;1452.13;ExperienceNow;Revisar
+SV015;Traslado Aeropuerto 15;Transporte;1465.51;TravelNet;
+SV016;Excursión Guiada 16;transporte;1943.23;FlyPlus;Descatalogado
+SV017;Crucero Mediterráneo 17;Alojamiento;2137.16;ExperienceNow;
+SV018;Circuito Europa 18;Seguros;;ExperienceNow;
+SV019;Alquiler Coche 19;Alojamiento;1876.63;ExperienceNow;
+SV020;Tour Gastronómico 20;seguros;1648.98;TravelNet;
+SV021;Hotel 3 Noches 21;Transporte;1673.74;TravelNet;
+SV022;Vuelo Nacional 22;Experiencias;1603.6;HotelHub;Revisar
+SV023;Pack Escapada 23;Paquetes;1222.55;ExperienceNow;Revisar
+SV024;Seguro Viaje 24;ALOJAMIENTO;1908.89;TravelNet;
+SV025;Traslado Aeropuerto 25;Seguros;1712.15;TravelNet;
+SV026;Excursión Guiada 26;Paquetes;1303.5;ExperienceNow;
+SV027;Crucero Mediterráneo 27;Experiencias;2165.15;FlyPlus;Revisar
+SV028;Circuito Europa 28;PAQUETES;970.52;ExperienceNow;Revisar
+SV029;Alquiler Coche 29;Experiencias;;FlyPlus;
+SV030;Tour Gastronómico 30;Experiencias;1128.6;ExperienceNow;Descatalogado
+SV031;Hotel 3 Noches 31;Alojamiento;2153.39;HotelHub;
+SV032;Vuelo Nacional 32;transporte;1885.27;HotelHub;
+SV005;Producto Duplicado;ALOJAMIENTO;99;TravelNet;Duplicado
