@@ -51,6 +51,8 @@ A partir del modelo de análisis se construyeron:
 - Facturación por comercial (barras)
 - % de facturación por provincia (barras)
 
+  <img width="1513" height="582" alt="Captura de pantalla 2026-07-08 093253" src="https://github.com/user-attachments/assets/ae112ab3-6cf5-44b6-9a5f-9471f5378114" />
+
 **KPIs principales del dashboard:**
 - Facturación total: **1.295.892,87 €**
 - Nº de ventas: **160**
